@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/DataAccess/">
+    <Project Path="DataAccess.Reception/DataAccess.Reception.csproj" />
+    <Project Path="DataAccess.UserManagement/DataAccess.UserManagement.csproj" />
+    <Project Path="DataAcess.TestDefinition/DataAccess.TestDefinition.csproj" />
+  </Folder>
+  <Folder Name="/DataAccessServiceContracts/">
+    <Project Path="ServiceContract.Reception/ServiceContract.Reception.csproj" />
+    <Project Path="ServiceContract.TestDefinition/ServiceContract.TestDefinition.csproj" />
+    <Project Path="ServiceContract.UserManagement/ServiceContract.UserManagement.csproj" />
+  </Folder>
+  <Folder Name="/DomainModels/">
+    <Project Path="DomainModel.Reception/DomainModel.Reception.csproj" />
+    <Project Path="DomainModel.TestDefinition/DomainModel.TestDefinition.csproj" />
+    <Project Path="DomainModel.UserManagement/DomainModel.UserManagement.csproj" />
+  </Folder>
+  <Folder Name="/Framework/">
+    <Project Path="Framework/Framework.csproj" />
+  </Folder>
+  <Project Path="Labratoary/Labratoary.csproj" />
+</Solution>

@@ -1,0 +1,13 @@
+# Visual Studio and .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.pfx
+*.p12
+.env
+*.mdf
+*.ldf
+efpt.config.json
+appsettings.Development.json

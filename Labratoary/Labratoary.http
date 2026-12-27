@@ -1,0 +1,6 @@
+@Labratoary_HostAddress = http://localhost:5208
+
+GET {{Labratoary_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

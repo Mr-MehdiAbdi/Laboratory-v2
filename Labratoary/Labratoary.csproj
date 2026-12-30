@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -8,6 +8,23 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DataAccess.Reception\DataAccess.Reception.csproj" />
+    <ProjectReference Include="..\DataAccess.UserManagement\DataAccess.UserManagement.csproj" />
+    <ProjectReference Include="..\DataAcess.TestDefinition\DataAccess.TestDefinition.csproj" />
+    <ProjectReference Include="..\DomainModel.TestDefinition\DomainModel.TestDefinition.csproj" />
+    <ProjectReference Include="..\DomainModel.Reception\DomainModel.Reception.csproj" />
+    <ProjectReference Include="..\DomainModel.UserManagement\DomainModel.UserManagement.csproj" />
+    <ProjectReference Include="..\Framework\Framework.csproj" />
+    <ProjectReference Include="..\ServiceContract.Reception\ServiceContract.Reception.csproj" />
+    <ProjectReference Include="..\ServiceContract.TestDefinition\ServiceContract.TestDefinition.csproj" />
+    <ProjectReference Include="..\ServiceContract.UserManagement\ServiceContract.UserManagement.csproj" />
   </ItemGroup>
 
 </Project>

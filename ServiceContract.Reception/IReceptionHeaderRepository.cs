@@ -10,7 +10,7 @@ namespace ServiceContract.Reception
         int Add(ReceptionHeader receptionHeader);
         void Remove(int receptionHeaderId);
         void Update(ReceptionHeader receptionHeader);
-        ReceptionHeader GetById(int receptionHeaderId);
+        ReceptionHeader Get(int receptionHeaderId);
         List<ReceptionHeader> GetAll();
 
     }

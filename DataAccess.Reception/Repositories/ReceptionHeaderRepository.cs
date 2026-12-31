@@ -24,14 +24,15 @@ public class ReceptionHeaderRepository : IReceptionHeaderRepository
         return db.ReceptionHeaders.ToList();
     }
 
-    public ReceptionHeader GetById(int receptionHeaderId) => db.ReceptionHeaders.FirstOrDefault(x => x.ReceptionHeaderId == receptionHeaderId);
+    public ReceptionHeader Get(int receptionHeaderId) => db.ReceptionHeaders.
+        FirstOrDefault(x => x.ReceptionHeaderId == receptionHeaderId);
 
     public void Remove(int receptionHeaderId)
     {
-        var remove = db.ReceptionHeaders.FirstOrDefault(x => x.ReceptionHeaderId == receptionHeaderId);
-        if(remove != null)
+        var receptionHeader = db.ReceptionHeaders.FirstOrDefault(x => x.ReceptionHeaderId == receptionHeaderId);
+        if(receptionHeader != null)
         {
-            db.ReceptionHeaders.Remove(remove);
+            db.ReceptionHeaders.Remove(receptionHeader);
             db.SaveChanges();
         }
         
@@ -47,7 +48,7 @@ public class ReceptionHeaderRepository : IReceptionHeaderRepository
             oldVersion.DoctorName= receptionHeader.DoctorName;
             oldVersion.TotalAmount = receptionHeader.TotalAmount;
             oldVersion.TotalPaid = receptionHeader.TotalPaid;
-            oldVersion.TotalRemained = receptionHeader.TotalRemained;
+            oldVersion.TotalRemained = receptionHeader.TotalAmount-oldVersion.TotalPaid;
             db.SaveChanges() ;
         }
     }

@@ -7,7 +7,7 @@ namespace ServiceContract.Reception
         int Add(ReceptionItem receptionItem);
         void Remove(int  receptionItemId);
         void Update(ReceptionItem receptionItem);
-        ReceptionItem GetById(int receptionItemId);
+        ReceptionItem Get(int receptionItemId);
         List<ReceptionItem> GetAll();
 
     }
